@@ -1,0 +1,6 @@
+{
+  "name": "PowerAge Electronics",
+  "description": "Total Power Solutions in Lahore, Pakistan. Industrial & Domestic UPS, Online UPS, Voltage Stabilizers, Solar Systems & Inverters, VRLA Batteries, Automatic Transfer Switches (ATS), PDUs, and Power Conditioning Equipment.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
